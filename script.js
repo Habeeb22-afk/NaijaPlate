@@ -38,7 +38,7 @@ of.method_.onchange = () => {
 };
 async function send(form, subject, extra, done) {
   const status = form.querySelector("[role=status]"), button = form.querySelector("button");
-  if (KEY.startsWith("PASTE")) { // no key yet: send through WhatsApp
+  if (form === of) { // food orders go to WhatsApp; other forms use Web3Forms
     const info = {...Object.fromEntries(new FormData(form)), ...extra};
     location.href = "https://wa.me/2349153880092?text=" + encodeURIComponent(subject + "\n" + Object.entries(info).map(([k,v]) => k + ": " + v).join("\n"));
     status.textContent = "Press send in WhatsApp to finish.";
@@ -82,7 +82,7 @@ function showPage() {
   const hash = location.hash.slice(1);
   const id = pages.some(p => p.id === hash) ? hash : "home";
   pages.forEach(p => p.hidden = p.id !== id);
-  $("bar").hidden = id !== "menu";
+  $("bar").hidden = id === "cart";
   document.querySelectorAll("nav div a").forEach(a => a.toggleAttribute("aria-current", a.hash === "#" + id));
   scrollTo({top: 0, behavior: "instant"});
 }
@@ -146,7 +146,12 @@ if (!matchMedia("(prefers-reduced-motion: reduce)").matches) setInterval(() => {
 }, 4000);
 
 // close the pop-up before going to the cart
-document.querySelectorAll('a[href="#cart"]').forEach(a => a.onclick = () => view.close());
+document.querySelectorAll('a[href="#cart"]').forEach(a => a.onclick = e => {
+  e.preventDefault();
+  view.close();
+  if (location.hash === "#cart") scrollTo({top: 0, behavior: "instant"});
+  else location.hash = "cart";
+});
 
 // phone menu button
 const nav = document.querySelector("nav");

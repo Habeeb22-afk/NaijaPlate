@@ -331,3 +331,4 @@ section.gold { background: #FDEBD3; }
 
 /* Floating WhatsApp button */
 #wa { position: fixed; right: 16px; bottom: calc(84px + env(safe-area-inset-bottom)); z-index: 5; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: #1FAF55; box-shadow: 0 4px 14px #0005; }
+@media (max-width: 640px) { footer { padding-bottom: 90px; } #menu { padding-bottom: 0; } }
