@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="favicon.ico?v=3" sizes="48x48"><link rel="icon" type="image/png" href="favicon.png?v=3"><link rel="apple-touch-icon" href="favicon.png"><meta name="theme-color" content="#123F2A">
+<title>NaijaPlate | Food in Agric, Ikorodu</title>
+<meta name="description" content="Order Nigerian food for delivery or pickup, or book a table, in Agric, Ikorodu.">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a class="brand" href="#home"><img src="logo.svg" alt="">NaijaPlate</a><div><a href="#home">Home</a><a href="#menu">Menu</a><a href="#book">Book</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#faq">FAQ</a></div><a id="cartIcon" href="#cart" aria-label="Open cart"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg><span id="count">0</span></a><button type="button" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button></nav>
+<main>
+<div class="page" id="home">
+<header><div><h1>Naija taste, straight to your table</h1><p class="rotate">Craving <b id="word">Jollof rice</b>?</p><p>Jollof, swallow, suya and more. Delivered, picked up or enjoyed with us.</p><a class="btn" href="#menu">Order now</a></div><img id="heroImg" class="hero" data-i="0" src="assets/food1.jpg" alt="A NaijaPlate meal"></header>
+<section><h2>Welcome to NaijaPlate</h2><p>We serve the Nigerian favourites you grew up with, for lunch at your desk, dinner at home or a table with friends.</p></section>
+<section><h2>Popular dishes</h2><div class="menu" id="popular"></div></section>
+<section class="gold"><h2>Why choose us?</h2><ul><li><b>Familiar food.</b> Rice, swallow, snacks and drinks in one order.</li><li><b>Your way.</b> Delivery, pickup or a table.</li><li><b>A real call.</b> We confirm every order by phone.</li></ul></section>
+<section><h2>Customer reviews</h2><p>Eaten with us? Your review could be the first one here.</p><a class="btn" href="https://wa.me/2349153880092?text=My%20NaijaPlate%20review%3A%20">Send a review</a></section>
+<section class="dark"><h2>Hungry now?</h2><a class="btn" href="#menu">Order now</a></section>
+</div>
+<div class="page" id="menu"><section><h2>Our menu</h2><div class="chips" id="chips"></div><div id="list"></div></section></div>
+<div class="page" id="cart"><section><h2>Your order</h2><a class="btn" href="#menu">Add more food</a><form id="orderForm" style="max-width:none">
+
+<div id="cartBox">
+<h3>Your cart</h3>
+<div id="lines">Your cart is empty.</div>
+<p class="status">Total: <span id="total">₦0</span> (delivery fee not included)</p>
+</div>
+<input name="name" placeholder="Your name" aria-label="Your name" required>
+<input name="phone" type="tel" placeholder="Phone number" aria-label="Phone number" required>
+<select name="method" aria-label="Delivery or pickup"><option>Delivery</option><option>Pickup</option></select>
+<textarea name="address" placeholder="Delivery address" aria-label="Delivery address" required></textarea>
+<button class="btn">Place order</button>
+<p class="status" role="status"></p>
+</form></section></div>
+<div class="page" id="about"><div class="band"><h1>About NaijaPlate</h1><p>Home-style Nigerian food in Agric, Ikorodu.</p></div>
+<section class="split"><div><h2>Our story</h2><p>NaijaPlate is built on a simple idea: getting good Nigerian food should be easy. Whether you want smoky jollof, a proper bowl of swallow or a quick snack, you can find it in one place.</p></div><img class="wide" src="assets/food2.jpg" alt="A NaijaPlate spread"></section>
+<section class="gold"><h2>Mission and values</h2><p>To serve tasty, familiar meals with care.</p><div class="cards"><div><h3>Clean</h3><p>Food prepared with care.</p></div><div><h3>Honest</h3><p>Prices you can see before you order.</p></div><div><h3>Friendly</h3><p>A real person calls to confirm.</p></div></div></section>
+<section><h2>How ordering works</h2><ol class="cards"><li>Pick your food from the menu.</li><li>Send your order with your details.</li><li>We call to confirm, then you enjoy.</li></ol><a class="btn" href="#menu">Order now</a> <a class="btn" href="#book">Book a table</a></section></div>
+<div class="page" id="book"><div class="band"><h1>Book a table</h1><p>Tell us when you’re coming and how many of you.</p></div><section class="split"><form id="bookForm">
+<input name="name" placeholder="Your name" aria-label="Your name" required>
+<input name="phone" type="tel" placeholder="Phone number" aria-label="Phone number" required>
+<input name="when" type="datetime-local" aria-label="Date and time" required>
+<input name="guests" type="number" min="1" placeholder="Number of guests" aria-label="Number of guests" required>
+<button class="btn">Request table</button>
+<p class="status" role="status"></p>
+</form><img class="wide" src="assets/food1.jpg" alt="Jollof rice and chicken"></section></div>
+<div class="page" id="contact"><div class="band"><h1>Contact us</h1><p>Questions, big orders or feedback: talk to us.</p></div><section><div class="cards"><div><h3>Call</h3><a href="tel:09153880092">09153880092</a></div><div><h3>WhatsApp</h3><a href="https://wa.me/2349153880092">Start a chat</a></div><div><h3>Visit</h3><a href="https://www.google.com/maps/search/?api=1&query=Agric+Ikorodu+Lagos">Agric, Ikorodu, Lagos</a></div><div><h3>Hours</h3><p>Call to check today’s hours.</p></div></div>
+<h2>Send a message</h2><form id="contactForm"><input name="name" placeholder="Your name" aria-label="Your name" required><input name="phone" type="tel" placeholder="Phone number" aria-label="Phone number" required><textarea name="message" placeholder="Your message" aria-label="Your message" required></textarea><button class="btn">Send message</button><p class="status" role="status"></p></form></section></div>
+<div class="page" id="faq"><section><h2>Questions</h2>
+<h3>Delivery</h3><details><summary>Do you deliver?</summary><p>Yes. Choose Delivery when you order and add your address.</p></details><details><summary>How much is delivery?</summary><p>We confirm the fee when we call, based on your address.</p></details>
+<h3>Payment</h3><details><summary>How can I pay?</summary><p>We tell you the payment options when we call to confirm.</p></details>
+<h3>Ordering</h3><details><summary>How do I order?</summary><p>Add food from the Menu, fill in your details and place the order. We call to confirm.</p></details><details><summary>Can I pick up?</summary><p>Yes. Choose Pickup on the order form.</p></details>
+<h3>Delivery locations</h3><details><summary>Where do you deliver?</summary><p>We are based in Agric, Ikorodu. Call or WhatsApp to check your area.</p></details></section></div>
+</main>
+<a id="bar" class="btn" href="#cart">Cart (0)</a>
+<a id="wa" href="https://wa.me/2349153880092?text=Hello%20NaijaPlate" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.7-5A9 9 0 1 1 8 19.3z"/><path d="M9 8c-1 3 3 8 7 7l.5-2-2.5-1-1 1c-1.5-.5-2.5-1.5-3-3l1-1-1-2z" fill="#fff" stroke="none"/></svg></a>
+<div id="toast" role="status"></div>
+<footer><p><b>NaijaPlate</b><br>Naija taste, straight to your table.<br>Agric, Ikorodu, Lagos<br><a href="tel:09153880092">09153880092</a></p></footer>
+
+<dialog id="view" aria-labelledby="viewName"><div class="box"><button type="button" id="close" aria-label="Close">×</button><img id="viewImg" src="logo.svg" alt=""><h2 id="viewName"></h2><p id="viewText"></p><p class="status" id="viewPrice"></p><button type="button" class="btn" id="viewAdd">Add to cart</button> <a class="btn" href="#cart" id="viewCart">View cart</a></div></dialog>
+<script src="script.js"></script>
+</body>
+</html>
